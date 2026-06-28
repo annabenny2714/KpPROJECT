@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-28T20:27:00 IST" name="Suite" finished-at="2026-06-28T20:27:10 IST" duration-ms="9711">
+    <groups>
+    </groups>
+    <test started-at="2026-06-28T20:27:00 IST" name="Test" finished-at="2026-06-28T20:27:10 IST" duration-ms="9711">
+      <class name="test.LoginTest">
+        <test-method signature="urlverification()[pri:1, instance:test.LoginTest@7e6f74c]" started-at="2026-06-28T20:27:06 IST" name="urlverification" finished-at="2026-06-28T20:27:06 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- urlverification -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@7e6f74c]" started-at="2026-06-28T20:27:06 IST" name="methd" finished-at="2026-06-28T20:27:06 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.urlverification()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@7e6f74c]" started-at="2026-06-28T20:27:06 IST" name="methd" finished-at="2026-06-28T20:27:06 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.tittleverification()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="tittleverification()[pri:2, instance:test.LoginTest@7e6f74c]" started-at="2026-06-28T20:27:06 IST" name="tittleverification" finished-at="2026-06-28T20:27:06 IST" duration-ms="30" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tittleverification -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.LoginTest@7e6f74c]" started-at="2026-06-28T20:27:06 IST" name="methd" finished-at="2026-06-28T20:27:06 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.LoginTest.loginbutton() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="loginbutton()[pri:3, instance:test.LoginTest@7e6f74c]" started-at="2026-06-28T20:27:06 IST" name="loginbutton" finished-at="2026-06-28T20:27:10 IST" duration-ms="3407" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginbutton -->
+      </class> <!-- test.LoginTest -->
+      <class name="test.HomeTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.HomeTest@3b69e7d1]" started-at="2026-06-28T20:27:00 IST" name="setup" finished-at="2026-06-28T20:27:05 IST" duration-ms="4848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@3b69e7d1]" started-at="2026-06-28T20:27:05 IST" name="methd" finished-at="2026-06-28T20:27:05 IST" duration-ms="35" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.urlverification()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="urlverification()[pri:1, instance:test.HomeTest@3b69e7d1]" started-at="2026-06-28T20:27:05 IST" name="urlverification" finished-at="2026-06-28T20:27:05 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- urlverification -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@3b69e7d1]" started-at="2026-06-28T20:27:05 IST" name="methd" finished-at="2026-06-28T20:27:05 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.tittleverification()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="tittleverification()[pri:2, instance:test.HomeTest@3b69e7d1]" started-at="2026-06-28T20:27:05 IST" name="tittleverification" finished-at="2026-06-28T20:27:05 IST" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tittleverification -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@3b69e7d1]" started-at="2026-06-28T20:27:05 IST" name="methd" finished-at="2026-06-28T20:27:05 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.viewbuttondisplayed()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="viewbuttondisplayed()[pri:3, instance:test.HomeTest@3b69e7d1]" started-at="2026-06-28T20:27:05 IST" name="viewbuttondisplayed" finished-at="2026-06-28T20:27:05 IST" duration-ms="43" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewbuttondisplayed -->
+        <test-method is-config="true" signature="methd(java.lang.reflect.Method)[pri:0, instance:test.HomeTest@3b69e7d1]" started-at="2026-06-28T20:27:05 IST" name="methd" finished-at="2026-06-28T20:27:05 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.HomeTest.loginbutton()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="loginbutton()[pri:4, instance:test.HomeTest@3b69e7d1]" started-at="2026-06-28T20:27:05 IST" name="loginbutton" finished-at="2026-06-28T20:27:06 IST" duration-ms="965" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginbutton -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.HomeTest@3b69e7d1]" started-at="2026-06-28T20:27:10 IST" name="teardown" finished-at="2026-06-28T20:27:10 IST" duration-ms="205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.HomeTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
